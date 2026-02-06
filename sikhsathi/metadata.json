@@ -1,0 +1,8 @@
+{
+  "name": "SikhSathi",
+  "description": "An interactive AI companion for exploring Sikhism, providing guidance from the Guru Granth Sahib and authorized texts with saffron-themed spiritual reflections.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
